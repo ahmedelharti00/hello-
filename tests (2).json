@@ -1,0 +1,16 @@
+{
+  "cas": [
+    {
+      "message": "salam",
+      "colonnes": 30
+    },
+    {
+      "message": "ouvert 24h",
+      "colonnes": 60
+    },
+    {
+      "message": "test",
+      "colonnes": 24
+    }
+  ]
+}
